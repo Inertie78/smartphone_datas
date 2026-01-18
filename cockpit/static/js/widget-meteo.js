@@ -6,7 +6,7 @@
 class WeatherWidget {
     constructor() {
         // Clé API OpenWeatherMap
-        this.apiKey = 'b65b650c6b25d8a0e00bb975c11b94f7';
+        this.apiKey = 'votre api key';
         this.baseUrl = 'https://api.openweathermap.org/data/2.5/weather';
         
         // Dernière position connue
